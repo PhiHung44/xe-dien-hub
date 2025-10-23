@@ -1,0 +1,18 @@
+# Bỏ qua thư mục node_modules
+node_modules/
+
+# Bỏ qua các biến môi trường
+.env
+.env.*
+
+# Bỏ các log, cache, debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# VSCode settings (tuỳ chọn)
+.vscode/
+
+# Build output nếu bạn build ra dist
+dist/
